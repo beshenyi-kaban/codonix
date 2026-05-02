@@ -1,0 +1,22 @@
+{
+  "name": "Codonix",
+  "version": "0.4.2",
+  "description": "Bioinformatics toolkit: FASTA/FASTQ parsing, k-mer counting, pairwise alignment, codon translation, GC analysis.",
+  "perl": "6.d",
+  "authors": [ "Codonix Contributors" ],
+  "license": "Artistic-2.0",
+  "tags": [ "bioinformatics", "genomics", "fasta", "fastq", "alignment" ],
+  "provides": {
+    "Codonix": "lib/Codonix.rakumod",
+    "Codonix::FASTA": "lib/Codonix/FASTA.rakumod",
+    "Codonix::FASTQ": "lib/Codonix/FASTQ.rakumod",
+    "Codonix::Sequence": "lib/Codonix/Sequence.rakumod",
+    "Codonix::Kmer": "lib/Codonix/Kmer.rakumod",
+    "Codonix::Align": "lib/Codonix/Align.rakumod",
+    "Codonix::Codon": "lib/Codonix/Codon.rakumod",
+    "Codonix::Stats": "lib/Codonix/Stats.rakumod"
+  },
+  "depends": [],
+  "test-depends": [ "Test" ],
+  "source-url": "https://example.org/codonix.git"
+}

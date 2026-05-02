@@ -1,0 +1,15 @@
+0.4.2  2025-09-30
+  - Codon: documented behaviour for non-ACGT codons (now mapped to 'X').
+  - Kmer: speed up canonical k-mer counting via bitwise revcomp.
+  - Stats: add length-histogram.
+
+0.4.1  2025-07-12
+  - FASTQ: trim-3prime now respects :window correctly at sequence end.
+  - FASTA: tolerate ';'-prefixed comment lines (Pearson 1988 dialect).
+
+0.4.0  2025-04-04
+  - API: Sequence::Record replaces the old plain-Hash record format.
+  - Align: traceback rewritten; ties now favour diagonal moves.
+
+0.3.0  2024-11-15
+  - Initial public release.

@@ -1,0 +1,18 @@
+#!/usr/bin/env raku
+use v6.d;
+use Codonix::FASTA;
+use Codonix::Stats;
+use Codonix::Sequence;
+
+#| codonix-stats <file.fa> -- print id, length, GC% per record.
+sub MAIN(Str $path) {
+    my @lengths;
+    for parse-fasta($path) -> $r {
+        my $gc = gc-content($r.seq);
+        @lengths.push: $r.length;
+        say sprintf('%-20s %8d  GC=%.2f%%', $r.id, $r.length, $gc * 100);
+    }
+    say '---';
+    say "records: { @lengths.elems }";
+    say "N50:     { n50(@lengths) }";
+}
